@@ -188,15 +188,16 @@ CSS は単一バンドル。JS は `integrations/cleanup-scripts.mjs` がビル�
 
 この変更では互換用の旧 props を残さず、リポジトリ内の利用箇所も同時に移行しています。別案件にコピーした部品は次の表で移行してください。
 
-| 以前                               | 現在                                                   |
-| ---------------------------------- | ------------------------------------------------------ |
-| `scripts/components/ui/*.ts`       | 各 UI の `{ComponentName}.client.ts`                   |
-| `Button label="保存"`              | `<Button>保存</Button>`                                |
-| `Button href="/"`                  | `<Link href="/">トップ</Link>`                         |
-| Icon の size / width / SP 用 props | `--icon-size` / `--icon-width` / `-sp` 変数            |
-| Picture の img / sp                | `img` / `sp` props                                     |
-| Picture の width / widthSp         | `--picture-width` / `--picture-width-sp`               |
-| Container の maxWidth / padding    | `--container-max-width` / `--container-padding`        |
-| Grid の repeat / gap など          | `--grid-repeat` / `--grid-gap` など（寸法は CSS 単位） |
-| Grid / Container の as             | HTML 要素に `o-grid` / `o-container` を直接指定        |
-| Modal の dataModalId               | 標準形式の `data-modal-id`                             |
+| 以前                                | 現在                                                   |
+| ----------------------------------- | ------------------------------------------------------ |
+| `scripts/components/ui/*.ts`        | 各 UI の `{ComponentName}.client.ts`                   |
+| `Button label="保存"`               | `<Button>保存</Button>`                                |
+| `Button href="/"`                   | `<Link href="/">トップ</Link>`                         |
+| Icon の size / width / SP 用 props  | `--icon-size` / `--icon-width` / `-sp` 変数            |
+| Picture の `sp.src`                 | `sp.srcSet`（source の標準属性）                       |
+| Picture の URL 補完・`loading` 既定 | 利用側で URL と `loading` を指定                       |
+| Picture の width / widthSp          | `--picture-width` / `--picture-width-sp`               |
+| Container の maxWidth / padding     | `--container-max-width` / `--container-padding`        |
+| Grid の repeat / gap など           | `--grid-repeat` / `--grid-gap` など（寸法は CSS 単位） |
+| Grid / Container の as              | HTML 要素に `o-grid` / `o-container` を直接指定        |
+| Modal の dataModalId                | 標準形式の `data-modal-id`                             |

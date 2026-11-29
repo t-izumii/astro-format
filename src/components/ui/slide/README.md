@@ -29,8 +29,9 @@ import Carousel from "@/components/ui/slide";
 `options` は Splide の移動距離・複製・ページ数の計算に関わるため、CSS に置き換えず props で渡します。`gap` もライブラリが計算に使います。
 
 - `type`（`slide` / `loop`）は breakpoints では変更できません。マウント時に固定されます。
-- `overflowOnly` を付けると、スライドがはみ出す場合だけカルーセルとして動きます。
 - `autoplay` を有効にすると、停止・再開ボタンを出力します。`interval` を省略した場合は Splide の既定値（5000ms）になります。
+
+`options` とは別の prop の `overflowOnly` を付けると、スライドがはみ出す場合だけカルーセルとして動きます（`<Carousel overflowOnly options={{ type: "loop" }}>`）。
 
 ## 子要素の渡し方
 
